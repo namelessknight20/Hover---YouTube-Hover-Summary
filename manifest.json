@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Hover Summary",
+  "version": "1.0.0",
+  "description": "Hover over a YouTube video thumbnail to see a free, fully local summary of its content. No API key, no account, no cost.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube Hover Summary settings",
+    "default_popup": "options.html"
+  },
+  "options_page": "options.html"
+}

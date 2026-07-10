@@ -1,0 +1,28 @@
+#yhs-tooltip {
+  display: none;
+  position: fixed;
+  z-index: 999999;
+  max-width: 320px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: rgba(20, 20, 20, 0.96);
+  color: #fff;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+
+#yhs-tooltip.yhs-visible {
+  display: block;
+}
+
+#yhs-tooltip.yhs-loading {
+  color: #ccc;
+  font-style: italic;
+}
+
+#yhs-tooltip.yhs-error {
+  color: #ff8a8a;
+}
